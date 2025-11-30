@@ -1,0 +1,6 @@
+fastapi==0.95.2
+uvicorn==0.22.0
+scikit-learn
+joblib
+numpy
+pydantic
